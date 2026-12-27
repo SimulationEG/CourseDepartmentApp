@@ -65,6 +65,386 @@ namespace CourseDepartmentApp.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Courses");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Code = "CS101",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Basics of programming with C#.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 30,
+                            PassingScore = 60m,
+                            Price = 1500m,
+                            Title = "Introduction to Programming"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Code = "CS102",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 4m,
+                            Description = "OOP concepts using C#.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 30,
+                            PassingScore = 60m,
+                            Price = 2000m,
+                            Title = "Object Oriented Programming"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Code = "CS103",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Fundamental data structures.",
+                            IsActive = true,
+                            Level = (byte)2,
+                            MaxStudents = 25,
+                            PassingScore = 50m,
+                            Price = 1800m,
+                            Title = "Data Structures"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Code = "CS104",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 4m,
+                            Description = "Algorithm design and analysis.",
+                            IsActive = true,
+                            Level = (byte)2,
+                            MaxStudents = 25,
+                            PassingScore = 60m,
+                            Price = 2200m,
+                            Title = "Algorithms"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Code = "CS105",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "SQL and relational databases.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 35,
+                            PassingScore = 50m,
+                            Price = 1700m,
+                            Title = "Database Fundamentals"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Code = "CS106",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Advanced SQL Server queries.",
+                            IsActive = true,
+                            Level = (byte)2,
+                            MaxStudents = 25,
+                            PassingScore = 60m,
+                            Price = 1900m,
+                            Title = "Advanced SQL"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Code = "CS107",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 4m,
+                            Description = "Introduction to web development.",
+                            IsActive = true,
+                            Level = (byte)2,
+                            MaxStudents = 30,
+                            PassingScore = 50m,
+                            Price = 2500m,
+                            Title = "Web Development"
+                        },
+                        new
+                        {
+                            Id = 8,
+                            Code = "CS108",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 4m,
+                            Description = "Building APIs with ASP.NET Core.",
+                            IsActive = true,
+                            Level = (byte)3,
+                            MaxStudents = 25,
+                            PassingScore = 60m,
+                            Price = 3000m,
+                            Title = "ASP.NET Core"
+                        },
+                        new
+                        {
+                            Id = 9,
+                            Code = "CS109",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Software architecture principles.",
+                            IsActive = true,
+                            Level = (byte)3,
+                            MaxStudents = 20,
+                            PassingScore = 60m,
+                            Price = 2800m,
+                            Title = "Software Architecture"
+                        },
+                        new
+                        {
+                            Id = 10,
+                            Code = "CS110",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 4m,
+                            Description = "Scalable system design fundamentals.",
+                            IsActive = true,
+                            Level = (byte)3,
+                            MaxStudents = 20,
+                            PassingScore = 60m,
+                            Price = 3500m,
+                            Title = "System Design"
+                        },
+                        new
+                        {
+                            Id = 11,
+                            Code = "IS101",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "How organizations use information systems.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 35,
+                            PassingScore = 60m,
+                            Price = 1400m,
+                            Title = "Information Systems Fundamentals"
+                        },
+                        new
+                        {
+                            Id = 12,
+                            Code = "SE201",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Gathering and writing software requirements.",
+                            IsActive = true,
+                            Level = (byte)2,
+                            MaxStudents = 25,
+                            PassingScore = 65m,
+                            Price = 1700m,
+                            Title = "Software Requirements"
+                        },
+                        new
+                        {
+                            Id = 13,
+                            Code = "SE301",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Designing maintainable software systems.",
+                            IsActive = true,
+                            Level = (byte)3,
+                            MaxStudents = 24,
+                            PassingScore = 65m,
+                            Price = 2000m,
+                            Title = "Software Architecture"
+                        },
+                        new
+                        {
+                            Id = 14,
+                            Code = "CY201",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Protecting networks and systems.",
+                            IsActive = true,
+                            Level = (byte)2,
+                            MaxStudents = 22,
+                            PassingScore = 70m,
+                            Price = 2100m,
+                            Title = "Network Security"
+                        },
+                        new
+                        {
+                            Id = 15,
+                            Code = "DS101",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Data analysis and visualization basics.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 30,
+                            PassingScore = 60m,
+                            Price = 1900m,
+                            Title = "Introduction to Data Science"
+                        },
+                        new
+                        {
+                            Id = 16,
+                            Code = "AI301",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Supervised learning fundamentals.",
+                            IsActive = true,
+                            Level = (byte)3,
+                            MaxStudents = 20,
+                            PassingScore = 70m,
+                            Price = 2400m,
+                            Title = "Machine Learning Basics"
+                        },
+                        new
+                        {
+                            Id = 17,
+                            Code = "NW201",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "TCP/IP, routing, and switching.",
+                            IsActive = true,
+                            Level = (byte)2,
+                            MaxStudents = 26,
+                            PassingScore = 60m,
+                            Price = 1800m,
+                            Title = "Computer Networks"
+                        },
+                        new
+                        {
+                            Id = 18,
+                            Code = "MA101",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 4m,
+                            Description = "Limits, derivatives, and integrals.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 40,
+                            PassingScore = 60m,
+                            Price = 1200m,
+                            Title = "Calculus I"
+                        },
+                        new
+                        {
+                            Id = 19,
+                            Code = "MA201",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Matrices, vectors, and linear systems.",
+                            IsActive = true,
+                            Level = (byte)2,
+                            MaxStudents = 35,
+                            PassingScore = 60m,
+                            Price = 1300m,
+                            Title = "Linear Algebra"
+                        },
+                        new
+                        {
+                            Id = 20,
+                            Code = "BA101",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Planning, organizing, and leading teams.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 40,
+                            PassingScore = 60m,
+                            Price = 1100m,
+                            Title = "Principles of Management"
+                        },
+                        new
+                        {
+                            Id = 21,
+                            Code = "AC101",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Financial statements and bookkeeping.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 30,
+                            PassingScore = 60m,
+                            Price = 1350m,
+                            Title = "Financial Accounting"
+                        },
+                        new
+                        {
+                            Id = 22,
+                            Code = "MK201",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Online channels and campaign basics.",
+                            IsActive = true,
+                            Level = (byte)2,
+                            MaxStudents = 28,
+                            PassingScore = 60m,
+                            Price = 1450m,
+                            Title = "Digital Marketing"
+                        },
+                        new
+                        {
+                            Id = 23,
+                            Code = "EN101",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 2m,
+                            Description = "Reading and writing for university study.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 25,
+                            PassingScore = 60m,
+                            Price = 900m,
+                            Title = "Academic English"
+                        },
+                        new
+                        {
+                            Id = 24,
+                            Code = "GD101",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Typography, color, and layout.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 20,
+                            PassingScore = 60m,
+                            Price = 1600m,
+                            Title = "Visual Design Basics"
+                        },
+                        new
+                        {
+                            Id = 25,
+                            Code = "EE201",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 4m,
+                            Description = "DC and AC circuit fundamentals.",
+                            IsActive = true,
+                            Level = (byte)2,
+                            MaxStudents = 24,
+                            PassingScore = 65m,
+                            Price = 1750m,
+                            Title = "Circuit Analysis"
+                        },
+                        new
+                        {
+                            Id = 26,
+                            Code = "MD101",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 4m,
+                            Description = "Introduction to body systems.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 30,
+                            PassingScore = 70m,
+                            Price = 2600m,
+                            Title = "Human Anatomy"
+                        },
+                        new
+                        {
+                            Id = 27,
+                            Code = "LW101",
+                            CreatedAtUtc = new DateTime(2026, 12, 24, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreditHours = 3m,
+                            Description = "Legal systems and basic legal concepts.",
+                            IsActive = true,
+                            Level = (byte)1,
+                            MaxStudents = 35,
+                            PassingScore = 60m,
+                            Price = 1500m,
+                            Title = "Introduction to Law"
+                        });
                 });
 
             modelBuilder.Entity("CourseDepartmentApp.Entities.Department", b =>
@@ -88,6 +468,148 @@ namespace CourseDepartmentApp.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Departments");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Code = 101,
+                            IsDeleted = false,
+                            Name = "Computer Science"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Code = 102,
+                            IsDeleted = false,
+                            Name = "Information Systems"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Code = 103,
+                            IsDeleted = false,
+                            Name = "Software Engineering"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Code = 104,
+                            IsDeleted = false,
+                            Name = "Cybersecurity"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Code = 105,
+                            IsDeleted = false,
+                            Name = "Data Science"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Code = 106,
+                            IsDeleted = false,
+                            Name = "Artificial Intelligence"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Code = 107,
+                            IsDeleted = false,
+                            Name = "Networks"
+                        },
+                        new
+                        {
+                            Id = 8,
+                            Code = 108,
+                            IsDeleted = false,
+                            Name = "Mathematics"
+                        },
+                        new
+                        {
+                            Id = 9,
+                            Code = 109,
+                            IsDeleted = false,
+                            Name = "Physics"
+                        },
+                        new
+                        {
+                            Id = 10,
+                            Code = 110,
+                            IsDeleted = false,
+                            Name = "Business Administration"
+                        },
+                        new
+                        {
+                            Id = 11,
+                            Code = 111,
+                            IsDeleted = false,
+                            Name = "Accounting"
+                        },
+                        new
+                        {
+                            Id = 12,
+                            Code = 112,
+                            IsDeleted = false,
+                            Name = "Marketing"
+                        },
+                        new
+                        {
+                            Id = 13,
+                            Code = 113,
+                            IsDeleted = false,
+                            Name = "English"
+                        },
+                        new
+                        {
+                            Id = 14,
+                            Code = 114,
+                            IsDeleted = false,
+                            Name = "Graphic Design"
+                        },
+                        new
+                        {
+                            Id = 15,
+                            Code = 115,
+                            IsDeleted = false,
+                            Name = "Electrical Engineering"
+                        },
+                        new
+                        {
+                            Id = 16,
+                            Code = 116,
+                            IsDeleted = false,
+                            Name = "Mechanical Engineering"
+                        },
+                        new
+                        {
+                            Id = 17,
+                            Code = 117,
+                            IsDeleted = false,
+                            Name = "Civil Engineering"
+                        },
+                        new
+                        {
+                            Id = 18,
+                            Code = 118,
+                            IsDeleted = false,
+                            Name = "Medicine"
+                        },
+                        new
+                        {
+                            Id = 19,
+                            Code = 119,
+                            IsDeleted = false,
+                            Name = "Pharmacy"
+                        },
+                        new
+                        {
+                            Id = 20,
+                            Code = 120,
+                            IsDeleted = false,
+                            Name = "Law"
+                        });
                 });
 #pragma warning restore 612, 618
         }

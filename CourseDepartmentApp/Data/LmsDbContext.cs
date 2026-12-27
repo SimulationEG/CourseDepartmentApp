@@ -13,5 +13,8 @@ public class LmsDbContext(DbContextOptions<LmsDbContext> options) : DbContext(op
     {
         modelBuilder.Entity<Department>()
             .HasQueryFilter("SoftDelete", d => !d.IsDeleted);
+
+        modelBuilder.Entity<Department>().HasData(SeedData.Departments);
+        modelBuilder.Entity<Course>().HasData(SeedData.Courses);
     }
 }
